@@ -1,8 +1,8 @@
 ![Bargavi Banner](banner.png)
-## 👋 Hi, I'm Bargavi
+## 👋 Hello, I'm Bargavi
 
-I'm a second-year *B.Com (Accounting & Finance)*
-student at *VISTAS*. Accounting taught me to read
+I'm a second-year **B.Com (Accounting & Finance)**
+student at **VISTAS**. Accounting taught me to read
 numbers. Now I'm learning to code, so I can turn
 numbers into insights. 📊
 
