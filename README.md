@@ -7,7 +7,7 @@ numbers. Now I'm learning to code, so I can turn
 numbers into insights. 📊
 
 ## 🎯 My Goal
-To become a *Data & Finance Analyst*.
+To become a **Data & Finance Analyst**.
 
 ## 💻 Currently Learning
 - Full-stack web development
